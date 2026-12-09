@@ -1,3 +1,5 @@
+import java.util.Locale;
+
 /**
  * Represents a single student with personal and academic information.
  *
@@ -133,7 +135,7 @@ public class Student {
 
     @Override
     public String toString() {
-        return String.format("Student[ID=%s, Name=%s, Major=%s, GPA=%.2f, Credits=%d, Honors=%s]",
+        return String.format(Locale.US, "Student[ID=%s, Name=%s, Major=%s, GPA=%.2f, Credits=%d, Honors=%s]",
                 id, name, major, gpa, credits, isHonors() ? "Yes" : "No");
     }
 

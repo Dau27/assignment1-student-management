@@ -1,3 +1,5 @@
+import java.util.Locale;
+
 /**
  * Driver program for the Student Management System.
  *
@@ -48,7 +50,7 @@ public class Main {
         Student topCredits = course.highestCreditStudent();
         System.out.println();
         System.out.println("Highest-credit student: " + topCredits);
-        System.out.printf("Course average GPA: %.2f%n", course.courseAverageGPA());
+        System.out.printf(Locale.US, "Course average GPA: %.2f%n", course.courseAverageGPA());
 
         // ===================== Error handling demo =====================
         printHeader("Error handling (invalid data and indexes)");
@@ -106,7 +108,7 @@ public class Main {
         System.out.println("Honors list:");
         for (Student s : students) {
             if (s.isHonors()) {
-                System.out.printf("  - %s (%s), GPA %.2f%n", s.getName(), s.getId(), s.getGpa());
+                System.out.printf(Locale.US, "  - %s (%s), GPA %.2f%n", s.getName(), s.getId(), s.getGpa());
             }
         }
     }

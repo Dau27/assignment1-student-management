@@ -1,4 +1,6 @@
 import java.util.Arrays;
+import java.util.Locale;
+
 /**
  * Represents a course taught by an instructor with a fixed number of seats.
  *
@@ -122,7 +124,7 @@ public class Course {
     @Override
     public String toString() {
         StringBuilder sb = new StringBuilder();
-        sb.append(String.format("Course: %s | Instructor: %s | Enrolled: %d/%d | Average GPA: %.2f",
+        sb.append(String.format(Locale.US, "Course: %s | Instructor: %s | Enrolled: %d/%d | Average GPA: %.2f",
                 courseName, instructor, getEnrolledCount(), students.length, courseAverageGPA()));
         for (int i = 0; i < students.length; i++) {
             sb.append(System.lineSeparator());
