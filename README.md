@@ -4,6 +4,8 @@ A console Java program that manages students and courses. It shows the core idea
 object-oriented programming: classes and objects, constructors, encapsulation, data hiding,
 arrays of objects and composition.
 
+**Version:** 1.0
+
 ## Table of Contents
 
 - [A. Project Overview](#a-project-overview)
